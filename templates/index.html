@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Kutay Sarıkaya | SENTINEL AI TERMINAL</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="/static/socket.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="brand">KUTAY SARIKAYA SENTINEL AI TERMINAL</div>
+  <p style="color:#888">Global Economy Intelligence | Canlı Haber & Finans Analizi</p>
+</header>
+
+<div class="ticker">
+<span>USD: <span id="usd">{{ rates.USD }}</span> ₺</span>
+<span>EUR: <span id="eur">{{ rates.EUR }}</span> ₺</span>
+<span>GRAM ALTIN: <span id="altin">{{ rates.ALTIN }}</span> ₺</span>
+<span>{{ time }}</span>
+</div>
+
+<div class="chart-container">
+<canvas id="chart" height="150"></canvas>
+<script src="/static/chart.js"></script>
+</div>
+
+<div id="grid" class="grid"></div>
+
+<footer>
+<p>Kutay Sarıkaya © 2026 | SENTINEL AI Terminal</p>
+<p style="color:#888">Canlı veriler Türkiye’nin önde gelen ekonomi kaynaklarından alınmaktadır. AI destekli duygu analizi ve grafikler ile yatırım ve haber takibi yapılabilir.</p>
+</footer>
+
+</body>
+</html>

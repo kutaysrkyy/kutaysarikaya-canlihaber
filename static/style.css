@@ -1,0 +1,52 @@
+body {
+    background:#0b0e11;
+    color:#eaecef;
+    font-family: Inter, Arial, sans-serif;
+    margin:0;
+}
+
+header {
+    background:#111;
+    padding:20px;
+    border-bottom:2px solid #222;
+}
+
+.brand {
+    font-size:32px;
+    font-weight:900;
+    letter-spacing:1px;
+}
+
+.ticker {
+    background:#000;
+    padding:10px;
+    color:#f0b90b;
+    font-weight:600;
+}
+
+.grid {
+    display:grid;
+    grid-template-columns: repeat(auto-fill,minmax(320px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.card {
+    background:#111;
+    border:1px solid #222;
+    padding:20px;
+    transition:.3s;
+}
+.card:hover {
+    border-color:#f0b90b;
+    transform:scale(1.02);
+}
+
+.POSITIVE { border-left:5px solid #0ecb81 }
+.NEGATIVE { border-left:5px solid #f6465d }
+.NEUTRAL  { border-left:5px solid #888 }
+
+.source {
+    color:#888;
+    font-size:12px;
+}
